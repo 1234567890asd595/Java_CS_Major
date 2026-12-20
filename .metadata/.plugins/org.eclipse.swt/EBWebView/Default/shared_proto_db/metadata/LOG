@@ -1,3 +1,5 @@
-2026/12/19-22:05:36.542 11a8 Reusing MANIFEST C:\Users\yedid\eclipse-workspace\Java_CS_Major\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001
-2026/12/19-22:05:36.544 11a8 Recovering log #3
-2026/12/19-22:05:36.545 11a8 Reusing old log C:\Users\yedid\eclipse-workspace\Java_CS_Major\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/000003.log 
+2026/12/20-10:44:25.752 4c68 Recovering log #3
+2026/12/20-10:44:25.752 4c68 Level-0 table #3: started
+2026/12/20-10:44:25.756 4c68 Level-0 table #3: 630 bytes OK
+2026/12/20-10:44:25.776 4c68 Delete type=0 #3
+2026/12/20-10:44:25.776 4c68 Delete type=3 #1

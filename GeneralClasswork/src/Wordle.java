@@ -65,12 +65,8 @@ public class Wordle {
 
 				String temp = word;
 /*Somehow instead of the next block of commented code:
- * the piano algo:
- * go over and delete (aka replace wth 0) all perfects.
- * go over again and for each letter from guess in real if(as so) delete the real
- *  (aka if there is 2L in guess and one in real so first L w but second y
- * else {grey} - use a nested [5][2] array to store results and then print at the end
- * don't forget about temp and allCorrect*/
+ * base rule - black out both copies - also in guess word and also in the real word
+ * first go over and get spot ons, and then go and check for "in the word"s - keeping rule No.1*/
 				
 				
 				//				for (int userLetter = 0; userLetter < userWord.length(); userLetter++) {

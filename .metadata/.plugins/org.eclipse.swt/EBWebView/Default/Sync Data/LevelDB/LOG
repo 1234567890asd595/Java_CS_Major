@@ -1,3 +1,5 @@
-2026/12/19-22:05:36.499 36a4 Reusing MANIFEST C:\Users\yedid\eclipse-workspace\Java_CS_Major\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/MANIFEST-000001
-2026/12/19-22:05:36.504 36a4 Recovering log #3
-2026/12/19-22:05:36.505 36a4 Reusing old log C:\Users\yedid\eclipse-workspace\Java_CS_Major\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/000003.log 
+2026/12/20-10:44:25.667 4c68 Recovering log #3
+2026/12/20-10:44:25.667 4c68 Level-0 table #3: started
+2026/12/20-10:44:25.670 4c68 Level-0 table #3: 136 bytes OK
+2026/12/20-10:44:25.693 4c68 Delete type=0 #3
+2026/12/20-10:44:25.693 4c68 Delete type=3 #1
